@@ -1,0 +1,10 @@
+ID Inkaso: 10 - Response: {"detail":"success! message in queue","id":["77339997"],"process":"pending","status":true,"target":["6289668283442"]}
+ID Inkaso: 10 - Response: {"detail":"success! message in queue","id":["77342428"],"process":"pending","status":true,"target":["6289668283442"]}
+ID Inkaso: 11 - Response: {"detail":"success! message in queue","id":["77375174"],"process":"pending","status":true,"target":["6289668283442"]}
+ID Inkaso: 1501250001 - Response: {"detail":"success! message in queue","id":["78085409"],"process":"pending","status":true,"target":["6289668283442"]}
+ID Inkaso: 1501250004 - Response: {"detail":"success! message in queue","id":["80038603"],"process":"pending","status":true,"target":["6285235627605"]}
+ID Inkaso: 1501250006 - Response: {"detail":"success! message in queue","id":["80781735"],"process":"pending","requestid":3716083,"status":true,"target":["6285235627605"]}
+ID Inkaso: 1501250006 - Response: {"detail":"success! message in queue","id":["80785768"],"process":"pending","requestid":3722342,"status":true,"target":["6285235627605"]}
+ID Inkaso: 1501250007 - Response: {"detail":"success! message in queue","id":["80786232"],"process":"pending","requestid":3723185,"status":true,"target":["6285235627605"]}
+ID Inkaso: 1501250008 - Response: {"detail":"success! message in queue","id":["80787752"],"process":"pending","requestid":3725796,"status":true,"target":["6285235627605"]}
+ID Inkaso: 1501250012 - Response: {"detail":"success! message in queue","id":["83081615"],"process":"pending","quota":{"6285235627605":{"details":"deduced from total quota","quota":1000,"remaining":999,"used":1}},"requestid":8476541,"status":true,"target":["6285235627605"]}

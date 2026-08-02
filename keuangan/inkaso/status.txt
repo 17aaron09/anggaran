@@ -1,0 +1,8 @@
+ID Inkaso:  - Response: {"reason":"target invalid","status":false}
+ID Inkaso:  - Response: {"reason":"target invalid","status":false}
+ID Inkaso:  - Response: {"reason":"target invalid","status":false}
+ID Inkaso: 8 - Response: {"detail":"success! message in queue","id":["77361629"],"process":"pending","status":true,"target":["6289668283442"]}
+ID Inkaso: 9 - Response: {"detail":"success! message in queue","id":["77362628"],"process":"pending","status":true,"target":["6289668283442"]}
+ID Inkaso: 1501250009 - Response: {"detail":"success! message in queue","id":["80797371"],"process":"pending","requestid":3740322,"status":true,"target":["6285235627605"]}
+ID Inkaso: 1501250009 - Response: {"detail":"success! message in queue","id":["80797751"],"process":"pending","requestid":3740906,"status":true,"target":["6285235627605"]}
+ID Inkaso: 1501250009 - Response: {"detail":"success! message in queue","id":["80798784"],"process":"pending","requestid":3742507,"status":true,"target":["6285235627605"]}

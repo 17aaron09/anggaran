@@ -1,0 +1,47 @@
+    <!DOCTYPE html>
+<html>
+<head>
+    <title>Silahkan Login</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</head>
+    
+<body>
+<div style="background-image: url('9276381.jpg');">
+    
+<form>
+    <div class="container">
+    <div class="col-sm-5  text-center">
+<br><br><br><br><br>
+    <h2 class="text-center" for="pswd">Enter your password: </h2>
+<br>
+    <div class="col-7">
+    <input type="password" id="pswd" class="form-control">
+    </div>
+<br><br><br>
+    <input type="button" value="Submit" onclick="checkPswd();" />
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+    </div>
+    </div>
+</form>
+     
+<!--Function to check password the already set password is admin-->
+<script type="text/javascript">
+    function checkPswd() {
+        var confirmPassword = "nusaputera";
+        var password = document.getElementById("pswd").value;
+        if (password == confirmPassword) {
+             window.location="index8551.php";
+        }
+        else{
+            alert("Passwords do not match.");
+        }
+    }
+</script>
+</div>
+</body>
+</html>
+

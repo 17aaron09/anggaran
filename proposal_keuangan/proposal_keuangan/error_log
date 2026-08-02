@@ -1,0 +1,722 @@
+[05-Apr-2022 08:46:57 Asia/Jakarta] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: YES) in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/connection.php on line 2
+[05-Apr-2022 08:46:57 Asia/Jakarta] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, bool given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/index8551.php on line 81
+[05-Apr-2022 08:46:57 Asia/Jakarta] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/index8551.php on line 82
+[07-Apr-2022 08:25:04 Asia/Jakarta] PHP Warning:  move_uploaded_file(./../lampiran/sd1.jpg): failed to open stream: No such file or directory in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/upload.php on line 15
+[07-Apr-2022 08:25:04 Asia/Jakarta] PHP Warning:  move_uploaded_file(): Unable to move '/tmp/phpQB4q2z' to './../lampiran/sd1.jpg' in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/upload.php on line 15
+[07-Apr-2022 08:29:23 Asia/Jakarta] PHP Warning:  move_uploaded_file(./../lampiran/home1.jpg): failed to open stream: No such file or directory in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/upload.php on line 15
+[07-Apr-2022 08:29:23 Asia/Jakarta] PHP Warning:  move_uploaded_file(): Unable to move '/tmp/phpJjJu0U' to './../lampiran/home1.jpg' in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/upload.php on line 15
+[08-Jun-2022 10:57:51 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[08-Jun-2022 10:57:51 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[08-Jun-2022 10:59:53 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[08-Jun-2022 10:59:53 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[08-Jun-2022 11:00:13 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[08-Jun-2022 11:00:13 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[08-Jun-2022 12:46:38 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[08-Jun-2022 12:46:38 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[05-Jul-2022 11:01:25 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[05-Jul-2022 11:02:24 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[05-Jul-2022 11:02:24 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[05-Jul-2022 11:02:24 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[05-Jul-2022 11:02:24 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[05-Jul-2022 11:02:24 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[05-Jul-2022 11:03:02 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[05-Jul-2022 11:03:02 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[11-Jul-2022 09:25:23 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[11-Jul-2022 09:25:40 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[11-Jul-2022 09:25:40 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[14-Jul-2022 12:14:44 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[14-Jul-2022 12:14:44 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[14-Jul-2022 12:14:44 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[14-Jul-2022 12:16:07 Asia/Jakarta] PHP Notice:  readfile(): read of 8192 bytes failed with errno=21 Is a directory in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/download.php on line 10
+[14-Jul-2022 12:16:37 Asia/Jakarta] PHP Notice:  readfile(): read of 8192 bytes failed with errno=21 Is a directory in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/download.php on line 10
+[14-Jul-2022 12:16:44 Asia/Jakarta] PHP Notice:  readfile(): read of 8192 bytes failed with errno=21 Is a directory in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/download.php on line 10
+[26-Jul-2022 15:24:14 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[26-Jul-2022 15:24:31 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[26-Jul-2022 15:24:57 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[26-Jul-2022 15:25:24 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[26-Jul-2022 15:25:24 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[26-Jul-2022 15:25:24 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[26-Jul-2022 15:25:54 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[26-Jul-2022 15:25:54 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[02-Aug-2022 14:47:57 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[02-Aug-2022 14:48:18 Asia/Jakarta] PHP Notice:  readfile(): read of 8192 bytes failed with errno=21 Is a directory in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/download.php on line 10
+[02-Aug-2022 14:48:26 Asia/Jakarta] PHP Notice:  readfile(): read of 8192 bytes failed with errno=21 Is a directory in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/download.php on line 10
+[02-Aug-2022 14:53:08 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[02-Aug-2022 14:54:18 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[02-Aug-2022 14:54:18 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[02-Aug-2022 14:54:18 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[02-Aug-2022 14:54:18 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[02-Aug-2022 14:54:18 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[02-Aug-2022 14:54:18 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[02-Aug-2022 14:58:22 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[02-Aug-2022 14:58:22 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[02-Aug-2022 14:58:22 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[02-Aug-2022 14:58:44 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[02-Aug-2022 15:04:00 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[10-Aug-2022 08:50:48 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[10-Aug-2022 08:50:48 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[10-Aug-2022 09:01:34 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[19-Aug-2022 09:12:09 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[29-Aug-2022 15:27:12 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[29-Aug-2022 15:27:12 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[12-Sep-2022 14:04:53 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[12-Sep-2022 14:04:53 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[12-Sep-2022 14:04:53 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[12-Sep-2022 14:06:00 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[12-Sep-2022 14:06:00 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[12-Sep-2022 14:06:00 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[12-Sep-2022 14:07:16 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[12-Sep-2022 14:07:16 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[12-Sep-2022 14:07:16 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[12-Sep-2022 14:07:16 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[12-Sep-2022 14:07:16 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[12-Sep-2022 14:07:38 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[12-Sep-2022 14:07:38 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[12-Sep-2022 14:07:38 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[12-Sep-2022 14:10:34 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[12-Sep-2022 14:10:34 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[12-Sep-2022 14:10:34 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[12-Sep-2022 14:10:48 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[12-Sep-2022 14:10:48 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[12-Sep-2022 14:10:48 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[22-Sep-2022 13:49:50 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[22-Sep-2022 14:57:25 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[03-Oct-2022 14:09:14 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[03-Oct-2022 14:09:35 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[03-Oct-2022 14:10:14 Asia/Jakarta] PHP Notice:  readfile(): read of 8192 bytes failed with errno=21 Is a directory in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/download.php on line 10
+[03-Oct-2022 14:22:06 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[03-Oct-2022 14:22:06 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[03-Oct-2022 14:26:11 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[06-Oct-2022 10:37:43 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[06-Oct-2022 10:37:43 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[06-Oct-2022 12:19:55 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[06-Oct-2022 12:19:55 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[06-Oct-2022 12:19:55 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[06-Oct-2022 12:19:55 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[06-Oct-2022 12:19:55 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[06-Oct-2022 12:22:28 Asia/Jakarta] PHP Notice:  readfile(): read of 8192 bytes failed with errno=21 Is a directory in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/download.php on line 10
+[06-Oct-2022 12:24:36 Asia/Jakarta] PHP Notice:  readfile(): read of 8192 bytes failed with errno=21 Is a directory in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/download.php on line 10
+[06-Oct-2022 13:30:18 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[06-Oct-2022 13:30:18 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[06-Oct-2022 13:30:18 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[06-Oct-2022 13:30:18 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[06-Oct-2022 13:30:18 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[17-Oct-2022 16:19:22 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[17-Oct-2022 16:19:22 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[17-Oct-2022 16:19:22 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[17-Oct-2022 16:19:46 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[17-Oct-2022 16:34:37 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[17-Oct-2022 16:34:37 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[28-Nov-2022 07:52:51 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[28-Nov-2022 07:53:11 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[28-Nov-2022 07:53:11 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[28-Nov-2022 07:53:11 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[08-Dec-2022 16:18:49 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[08-Dec-2022 16:18:49 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[08-Dec-2022 16:18:49 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[08-Dec-2022 16:19:18 Asia/Jakarta] PHP Notice:  Undefined index:  in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/tolak.php on line 35
+[08-Dec-2022 16:19:34 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[08-Dec-2022 16:19:46 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[08-Dec-2022 16:19:46 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[08-Dec-2022 16:19:46 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 484
+[09-Dec-2022 09:43:26 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 510
+[03-Jan-2023 17:12:10 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 510
+[03-Jan-2023 17:12:19 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 510
+[04-Jan-2023 16:23:55 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 510
+[04-Jan-2023 16:23:55 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 510
+[03-Feb-2023 11:02:37 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 510
+[16-Feb-2023 10:43:05 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 510
+[17-Feb-2023 11:58:51 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 510
+[17-Feb-2023 11:58:51 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 510
+[01-Mar-2023 08:53:40 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 510
+[02-Mar-2023 14:45:40 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 510
+[02-Mar-2023 14:45:40 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 510
+[02-Mar-2023 14:46:01 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 510
+[02-Mar-2023 14:46:01 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 510
+[02-Mar-2023 14:47:38 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 510
+[02-Mar-2023 15:20:04 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 510
+[02-Mar-2023 15:20:04 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 510
+[09-Mar-2023 11:34:43 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 510
+[09-Mar-2023 11:34:43 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 510
+[09-Mar-2023 11:34:43 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 510
+[09-Mar-2023 11:35:01 Asia/Jakarta] PHP Notice:  readfile(): read of 8192 bytes failed with errno=21 Is a directory in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/download.php on line 10
+[10-Mar-2023 08:16:24 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 510
+[10-Mar-2023 11:35:45 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 510
+[10-Mar-2023 11:35:45 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 510
+[10-Mar-2023 11:35:45 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 510
+[10-Mar-2023 16:53:12 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 510
+[16-Mar-2023 08:31:16 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 230
+[16-Mar-2023 11:28:22 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 230
+[16-Mar-2023 11:28:22 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 230
+[16-Mar-2023 11:28:22 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 230
+[16-Mar-2023 11:28:22 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 230
+[16-Mar-2023 11:30:50 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 230
+[16-Mar-2023 11:30:50 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 230
+[16-Mar-2023 11:30:50 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 230
+[16-Mar-2023 11:30:50 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 230
+[20-Mar-2023 10:17:40 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[20-Mar-2023 10:17:40 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[20-Mar-2023 10:17:40 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[20-Mar-2023 10:17:40 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[20-Mar-2023 10:17:40 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[20-Mar-2023 10:17:40 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[20-Mar-2023 10:17:40 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[20-Mar-2023 10:17:40 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[20-Mar-2023 10:17:40 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[20-Mar-2023 10:17:40 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[20-Mar-2023 10:17:40 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[20-Mar-2023 10:17:40 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[20-Mar-2023 10:17:40 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[20-Mar-2023 10:17:40 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[20-Mar-2023 10:17:40 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[20-Mar-2023 10:17:40 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[20-Mar-2023 10:17:40 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[20-Mar-2023 10:17:40 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[20-Mar-2023 10:17:40 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[20-Mar-2023 10:17:40 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[20-Mar-2023 10:17:40 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[20-Mar-2023 10:17:40 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[20-Mar-2023 10:17:40 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[20-Mar-2023 10:17:40 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[20-Mar-2023 10:17:40 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[20-Mar-2023 10:17:40 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[20-Mar-2023 10:17:40 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[20-Mar-2023 10:17:40 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[20-Mar-2023 10:17:40 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[20-Mar-2023 10:17:40 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[20-Mar-2023 10:17:40 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[20-Mar-2023 10:20:09 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[20-Mar-2023 10:20:09 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[20-Mar-2023 10:20:09 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[20-Mar-2023 10:20:09 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 16:13:39 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 320
+[21-Mar-2023 16:13:39 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 534
+[21-Mar-2023 16:13:39 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 534
+[21-Mar-2023 16:13:39 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 534
+[21-Mar-2023 16:14:09 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 320
+[21-Mar-2023 16:14:09 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 320
+[21-Mar-2023 16:14:09 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 320
+[21-Mar-2023 16:14:09 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 320
+[21-Mar-2023 16:14:09 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 534
+[21-Mar-2023 16:14:24 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 320
+[21-Mar-2023 16:14:24 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 320
+[21-Mar-2023 16:14:24 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 320
+[21-Mar-2023 16:14:24 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 320
+[21-Mar-2023 16:14:24 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 320
+[21-Mar-2023 16:14:24 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 320
+[21-Mar-2023 16:14:24 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 534
+[21-Mar-2023 16:14:38 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 320
+[21-Mar-2023 16:14:38 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 534
+[21-Mar-2023 16:14:38 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 534
+[21-Mar-2023 16:16:44 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 16:17:36 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 16:32:34 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 16:32:34 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 16:32:34 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 16:32:34 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 16:32:34 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 16:32:34 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 17:03:42 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 17:03:42 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 17:03:42 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 17:03:42 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 17:03:42 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 17:03:42 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 17:03:42 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 17:03:42 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 17:03:42 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 17:03:42 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 17:03:42 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 17:03:42 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 17:03:42 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 17:03:42 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 17:03:42 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 17:03:42 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 17:03:42 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 17:03:42 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 17:03:42 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 17:03:42 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 17:03:42 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 17:03:42 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 17:03:42 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 17:03:42 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 17:03:42 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 17:03:42 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 17:03:42 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 17:03:42 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 17:03:42 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 17:03:42 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 17:03:42 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 17:04:43 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 17:04:43 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 17:04:43 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Mar-2023 17:04:43 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[30-Mar-2023 14:29:14 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 320
+[30-Mar-2023 14:29:14 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 320
+[30-Mar-2023 14:29:14 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 320
+[30-Mar-2023 14:29:14 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 320
+[30-Mar-2023 14:29:14 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 320
+[30-Mar-2023 14:29:14 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 320
+[30-Mar-2023 14:29:14 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 320
+[30-Mar-2023 14:29:14 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 320
+[30-Mar-2023 14:29:14 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 320
+[30-Mar-2023 14:39:48 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[30-Mar-2023 14:40:19 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[31-Mar-2023 10:52:13 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[31-Mar-2023 11:43:54 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[31-Mar-2023 11:43:54 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[31-Mar-2023 14:24:27 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[31-Mar-2023 14:24:38 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[03-Apr-2023 07:46:36 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[03-Apr-2023 07:48:15 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[06-Apr-2023 07:56:17 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[14-Apr-2023 11:18:53 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[26-Apr-2023 12:53:07 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[26-Apr-2023 12:53:07 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[26-Apr-2023 12:53:07 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[26-Apr-2023 12:53:07 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[26-Apr-2023 12:53:07 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[26-Apr-2023 12:53:07 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[26-Apr-2023 12:53:07 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[26-Apr-2023 12:53:07 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[26-Apr-2023 12:53:07 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[04-May-2023 10:40:37 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[04-May-2023 10:40:55 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[04-May-2023 10:43:28 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[04-May-2023 13:47:27 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[16-May-2023 07:41:15 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[16-May-2023 07:41:30 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[05-Jun-2023 10:39:44 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[05-Jun-2023 11:22:05 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[13-Jun-2023 07:29:21 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[13-Jun-2023 07:35:30 Asia/Jakarta] PHP Notice:  readfile(): read of 8192 bytes failed with errno=21 Is a directory in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/download.php on line 10
+[13-Jun-2023 07:36:43 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[13-Jun-2023 07:39:52 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[13-Jun-2023 07:39:52 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[13-Jun-2023 07:39:52 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[13-Jun-2023 08:15:35 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[13-Jun-2023 08:15:35 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[13-Jun-2023 08:15:35 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[13-Jun-2023 08:15:58 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[14-Jun-2023 08:16:33 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[14-Jun-2023 08:16:33 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[14-Jun-2023 08:16:33 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[14-Jun-2023 08:16:33 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[14-Jun-2023 08:16:33 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[14-Jun-2023 08:16:33 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[14-Jun-2023 08:28:30 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[14-Jun-2023 08:50:36 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[14-Jun-2023 09:03:34 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[14-Jun-2023 09:12:02 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[14-Jun-2023 13:03:34 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[14-Jun-2023 13:03:34 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[15-Jun-2023 09:39:47 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[15-Jun-2023 09:41:56 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[15-Jun-2023 11:40:23 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[15-Jun-2023 15:18:03 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[15-Jun-2023 15:18:28 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[20-Jun-2023 08:15:23 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[20-Jun-2023 08:22:01 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[27-Jun-2023 10:24:11 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[27-Jun-2023 10:24:11 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[27-Jun-2023 10:24:11 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[27-Jun-2023 10:24:11 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[20-Jul-2023 17:16:42 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[20-Jul-2023 17:16:57 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[20-Jul-2023 17:18:23 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[20-Jul-2023 17:18:23 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[20-Jul-2023 17:18:49 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[04-Aug-2023 16:01:11 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[04-Aug-2023 16:01:11 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[04-Aug-2023 16:01:11 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[04-Aug-2023 16:35:13 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[04-Aug-2023 16:35:13 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[08-Aug-2023 11:55:19 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[08-Aug-2023 11:55:54 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Aug-2023 13:41:30 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[21-Aug-2023 13:42:20 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[21-Aug-2023 14:11:40 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[22-Aug-2023 12:57:25 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[22-Aug-2023 15:26:26 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[22-Aug-2023 15:26:26 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[22-Aug-2023 15:26:26 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[22-Aug-2023 15:26:26 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[22-Aug-2023 15:26:26 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[22-Aug-2023 15:26:26 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[22-Aug-2023 15:26:26 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[22-Aug-2023 15:26:26 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[22-Aug-2023 15:26:26 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[22-Aug-2023 15:27:09 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[22-Aug-2023 15:27:09 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[22-Aug-2023 15:27:09 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[22-Aug-2023 15:27:09 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[22-Aug-2023 15:27:09 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[22-Aug-2023 15:27:09 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[24-Aug-2023 10:56:03 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[24-Aug-2023 10:56:10 Asia/Jakarta] PHP Notice:  readfile(): read of 8192 bytes failed with errno=21 Is a directory in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/download.php on line 10
+[24-Aug-2023 10:56:21 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[24-Aug-2023 10:56:21 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[24-Aug-2023 10:56:21 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[24-Aug-2023 10:56:21 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[24-Aug-2023 10:56:21 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[24-Aug-2023 10:56:25 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[24-Aug-2023 10:56:25 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[24-Aug-2023 10:56:25 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[29-Aug-2023 12:38:12 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[29-Aug-2023 12:38:32 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[29-Aug-2023 12:38:32 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[29-Aug-2023 12:38:32 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[30-Aug-2023 10:41:48 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[30-Aug-2023 16:34:18 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[07-Sep-2023 07:36:59 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[07-Sep-2023 07:36:59 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[07-Sep-2023 07:36:59 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[07-Sep-2023 07:36:59 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[07-Sep-2023 07:36:59 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[07-Sep-2023 07:37:43 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[07-Sep-2023 07:37:43 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[07-Sep-2023 16:23:54 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[11-Sep-2023 14:00:19 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[18-Sep-2023 11:14:06 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[27-Sep-2023 14:38:24 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[27-Sep-2023 14:38:28 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[27-Sep-2023 14:38:34 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[06-Oct-2023 13:00:40 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[06-Oct-2023 13:00:40 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[06-Oct-2023 13:01:55 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[06-Oct-2023 13:01:55 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[06-Oct-2023 13:08:04 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[06-Oct-2023 13:08:04 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[06-Oct-2023 13:08:54 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[06-Oct-2023 13:08:54 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[06-Oct-2023 13:08:54 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[06-Oct-2023 13:08:54 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[06-Oct-2023 13:08:54 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[06-Oct-2023 13:12:06 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[10-Oct-2023 11:29:36 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[10-Oct-2023 12:26:42 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[10-Oct-2023 12:26:55 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[10-Oct-2023 12:27:16 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[10-Oct-2023 12:27:16 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[25-Oct-2023 13:35:40 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[31-Oct-2023 09:29:19 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[10-Nov-2023 15:23:33 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[10-Nov-2023 15:31:41 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[10-Nov-2023 15:50:36 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[10-Nov-2023 15:51:17 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[10-Nov-2023 15:58:37 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[10-Nov-2023 15:58:37 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[10-Nov-2023 15:58:37 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[13-Nov-2023 16:40:46 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[13-Nov-2023 16:40:46 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[16-Nov-2023 16:56:36 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[16-Nov-2023 16:56:36 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[23-Nov-2023 08:35:17 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[23-Nov-2023 08:35:30 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[23-Nov-2023 08:35:30 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[23-Nov-2023 08:35:30 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[23-Nov-2023 08:35:30 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[23-Nov-2023 08:35:30 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[23-Nov-2023 14:43:00 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[23-Nov-2023 14:43:00 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[23-Nov-2023 14:43:00 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[23-Nov-2023 14:43:00 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[23-Nov-2023 14:43:00 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[30-Nov-2023 08:29:03 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[30-Nov-2023 08:29:12 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[30-Nov-2023 08:31:11 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[30-Nov-2023 09:39:17 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[30-Nov-2023 09:39:17 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[30-Nov-2023 09:39:17 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[30-Nov-2023 09:39:17 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[30-Nov-2023 09:39:17 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[30-Nov-2023 09:39:17 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[30-Nov-2023 09:39:17 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[30-Nov-2023 09:39:56 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[08-Dec-2023 14:49:45 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[13-Dec-2023 10:10:21 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[13-Dec-2023 10:10:21 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[13-Dec-2023 10:12:37 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[13-Dec-2023 10:12:37 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[13-Dec-2023 10:14:31 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[13-Dec-2023 10:14:31 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[13-Dec-2023 11:54:37 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[13-Dec-2023 12:03:36 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[13-Dec-2023 12:03:36 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[08-Jan-2024 15:02:14 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[08-Jan-2024 15:02:14 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[08-Jan-2024 15:02:21 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[08-Jan-2024 15:02:21 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[08-Jan-2024 15:02:32 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[10-Jan-2024 09:24:22 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[10-Jan-2024 09:24:22 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[10-Jan-2024 09:24:22 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[10-Jan-2024 09:24:22 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[10-Jan-2024 09:24:22 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[10-Jan-2024 09:24:22 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[10-Jan-2024 09:24:22 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[10-Jan-2024 09:24:22 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[16-Jan-2024 14:44:00 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[16-Jan-2024 14:44:00 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[16-Jan-2024 14:44:09 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[16-Jan-2024 14:44:09 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[16-Jan-2024 14:44:09 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[16-Jan-2024 14:58:42 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[16-Jan-2024 14:58:42 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[29-Jan-2024 07:19:35 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[29-Jan-2024 07:19:35 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[29-Jan-2024 13:16:07 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[29-Jan-2024 13:16:16 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[29-Jan-2024 13:16:16 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[31-Jan-2024 16:20:14 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[16-Feb-2024 13:18:29 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[16-Feb-2024 13:18:29 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[16-Feb-2024 13:18:29 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[16-Feb-2024 13:18:29 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[16-Feb-2024 13:18:29 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[16-Feb-2024 13:18:29 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[16-Feb-2024 13:18:29 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[16-Feb-2024 13:18:29 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[16-Feb-2024 13:18:29 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[16-Feb-2024 13:18:42 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[16-Feb-2024 13:18:54 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[19-Feb-2024 13:44:41 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[04-Mar-2024 14:58:21 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[04-Mar-2024 14:58:26 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[04-Mar-2024 15:00:04 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[04-Mar-2024 15:00:09 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[04-Mar-2024 15:00:30 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[04-Mar-2024 16:36:23 Asia/Jakarta] PHP Notice:  A non well formed numeric value encountered in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[04-Mar-2024 16:36:30 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[07-Mar-2024 15:05:44 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[08-Mar-2024 11:49:36 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[08-Mar-2024 11:49:36 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[08-Mar-2024 11:49:43 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[08-Mar-2024 11:56:19 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[08-Mar-2024 11:57:06 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[17-Apr-2024 10:48:47 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[17-Apr-2024 10:48:47 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[17-Apr-2024 10:48:57 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[17-Apr-2024 10:48:57 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[17-Apr-2024 10:50:24 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[17-Apr-2024 10:50:38 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[07-May-2024 08:23:11 Asia/Jakarta] PHP Notice:  A non well formed numeric value encountered in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[08-May-2024 15:26:20 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[08-May-2024 15:27:12 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[08-May-2024 15:27:12 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[08-May-2024 15:29:19 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[13-May-2024 14:36:47 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[15-May-2024 15:45:43 Asia/Jakarta] PHP Notice:  A non well formed numeric value encountered in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[17-May-2024 11:49:09 Asia/Jakarta] PHP Notice:  Undefined index:  in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/tolak.php on line 35
+[21-May-2024 08:00:52 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[21-May-2024 08:01:28 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-May-2024 08:01:33 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[28-May-2024 10:30:40 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[28-May-2024 10:31:37 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[05-Jun-2024 12:37:28 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[05-Jun-2024 12:37:28 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[05-Jun-2024 12:37:28 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[05-Jun-2024 12:37:28 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[06-Jun-2024 10:01:09 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[06-Jun-2024 10:01:13 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[07-Jun-2024 13:38:24 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[07-Jun-2024 13:38:50 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[07-Jun-2024 13:48:59 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[07-Jun-2024 14:27:51 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[07-Jun-2024 14:27:51 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[07-Jun-2024 14:28:33 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[07-Jun-2024 14:28:33 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[07-Jun-2024 14:28:33 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[07-Jun-2024 14:29:32 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[07-Jun-2024 14:29:42 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[07-Jun-2024 14:29:42 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[07-Jun-2024 14:29:42 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[07-Jun-2024 14:29:50 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[07-Jun-2024 14:29:50 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[07-Jun-2024 14:29:50 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[07-Jun-2024 14:36:57 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[07-Jun-2024 14:36:57 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[07-Jun-2024 14:36:57 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[07-Jun-2024 14:37:05 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[07-Jun-2024 14:37:05 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[07-Jun-2024 14:37:05 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[10-Jun-2024 13:37:09 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[12-Jun-2024 14:10:20 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[12-Jun-2024 17:23:32 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[12-Jun-2024 17:23:32 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[12-Jun-2024 17:23:32 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[20-Jun-2024 16:32:36 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[20-Jun-2024 16:32:42 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[23-Jul-2024 07:35:01 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[23-Jul-2024 14:42:29 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[23-Jul-2024 14:42:29 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[23-Jul-2024 14:42:29 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[23-Jul-2024 14:42:29 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[23-Jul-2024 14:42:29 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[24-Jul-2024 09:10:51 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[29-Jul-2024 15:38:04 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[29-Jul-2024 15:38:04 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[29-Jul-2024 15:38:04 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[29-Jul-2024 15:38:04 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[31-Jul-2024 15:57:01 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[06-Aug-2024 08:07:10 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[07-Aug-2024 09:22:14 Asia/Jakarta] PHP Notice:  Undefined offset: 1 in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read.php on line 566
+[07-Aug-2024 09:22:17 Asia/Jakarta] PHP Notice:  readfile(): read of 8192 bytes failed with errno=21 Is a directory in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/download.php on line 10
+[07-Aug-2024 10:03:54 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[07-Aug-2024 10:04:45 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[07-Aug-2024 10:04:56 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[07-Aug-2024 14:34:12 Asia/Jakarta] PHP Notice:  A non well formed numeric value encountered in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[07-Aug-2024 14:34:12 Asia/Jakarta] PHP Notice:  A non well formed numeric value encountered in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[07-Aug-2024 14:34:12 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[12-Aug-2024 12:18:27 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[19-Aug-2024 09:52:15 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Aug-2024 09:58:35 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Aug-2024 10:00:16 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Aug-2024 10:33:36 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[21-Aug-2024 16:25:32 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[26-Aug-2024 09:25:01 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[26-Aug-2024 09:25:01 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[26-Aug-2024 09:25:01 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[26-Aug-2024 09:25:01 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[26-Aug-2024 09:25:01 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[26-Aug-2024 09:25:01 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[26-Aug-2024 09:25:01 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[26-Aug-2024 09:25:01 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[26-Aug-2024 09:25:01 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[26-Aug-2024 09:25:01 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[26-Aug-2024 09:30:18 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[28-Aug-2024 14:08:55 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[28-Aug-2024 14:59:05 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[28-Aug-2024 14:59:05 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[28-Aug-2024 14:59:05 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[28-Aug-2024 14:59:05 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[04-Sep-2024 13:40:37 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[04-Sep-2024 13:40:37 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[04-Sep-2024 13:40:37 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[04-Sep-2024 13:40:37 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[04-Sep-2024 13:40:37 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[04-Sep-2024 13:40:37 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[04-Sep-2024 13:40:37 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[04-Sep-2024 13:40:37 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[04-Sep-2024 13:40:37 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[04-Sep-2024 13:40:37 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[04-Sep-2024 16:23:10 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[04-Sep-2024 16:26:35 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[04-Sep-2024 16:26:35 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[04-Sep-2024 16:26:35 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[04-Sep-2024 16:26:35 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[12-Sep-2024 09:32:55 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[12-Sep-2024 09:34:10 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[12-Sep-2024 09:34:10 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[12-Sep-2024 09:34:10 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[12-Sep-2024 09:34:10 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[12-Sep-2024 10:50:52 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[12-Sep-2024 10:50:52 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[12-Sep-2024 10:50:52 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[12-Sep-2024 10:50:52 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[12-Sep-2024 10:50:52 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[12-Sep-2024 10:50:52 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[12-Sep-2024 10:50:52 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[12-Sep-2024 10:50:52 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[12-Sep-2024 10:50:52 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[12-Sep-2024 10:50:52 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[12-Sep-2024 10:50:52 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[12-Sep-2024 10:50:52 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[12-Sep-2024 10:50:52 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[12-Sep-2024 10:50:52 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[12-Sep-2024 10:50:52 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[01-Oct-2024 15:05:35 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[01-Oct-2024 15:05:35 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[01-Oct-2024 15:05:35 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[01-Oct-2024 15:05:35 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[01-Oct-2024 15:10:47 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[01-Oct-2024 15:10:47 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[01-Oct-2024 15:10:47 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[01-Oct-2024 15:10:47 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[07-Oct-2024 11:42:26 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[07-Oct-2024 11:42:26 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[07-Oct-2024 11:42:26 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[11-Oct-2024 14:19:02 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[17-Oct-2024 15:13:05 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[17-Oct-2024 15:13:05 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[17-Oct-2024 15:13:05 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[22-Oct-2024 11:13:14 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[22-Oct-2024 11:13:14 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[22-Oct-2024 11:13:14 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[23-Oct-2024 15:41:15 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[23-Oct-2024 15:41:15 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[01-Nov-2024 13:34:05 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[01-Nov-2024 13:34:14 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[01-Nov-2024 13:36:28 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[07-Nov-2024 15:50:03 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[19-Nov-2024 13:04:15 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[19-Nov-2024 13:04:15 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[19-Nov-2024 13:04:15 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[19-Nov-2024 13:04:15 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[19-Nov-2024 13:04:15 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[19-Nov-2024 13:04:15 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[19-Nov-2024 13:04:15 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[19-Nov-2024 13:04:15 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[19-Nov-2024 13:04:15 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[19-Nov-2024 13:04:15 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[05-Dec-2024 07:26:06 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[05-Dec-2024 07:26:06 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[05-Dec-2024 07:26:06 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[05-Dec-2024 07:26:19 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[05-Dec-2024 07:26:19 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[05-Dec-2024 07:26:19 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[05-Dec-2024 07:26:19 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[05-Dec-2024 07:26:19 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[05-Dec-2024 07:26:19 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[05-Dec-2024 07:26:34 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[05-Dec-2024 07:26:34 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[05-Dec-2024 07:26:34 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[05-Dec-2024 07:26:34 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[05-Dec-2024 07:26:34 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[05-Dec-2024 07:26:34 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[05-Dec-2024 07:27:02 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[05-Dec-2024 07:27:02 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[05-Dec-2024 07:27:02 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[05-Dec-2024 07:27:02 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[05-Dec-2024 07:27:02 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[05-Dec-2024 07:27:02 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[09-Dec-2024 10:31:07 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[09-Dec-2024 10:31:07 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[19-Dec-2024 10:59:39 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[20-Dec-2024 09:24:08 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[20-Dec-2024 09:24:08 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[20-Dec-2024 09:24:08 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[03-Jan-2025 16:08:58 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[03-Jan-2025 16:08:58 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[03-Jan-2025 16:08:58 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[03-Jan-2025 16:10:03 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[03-Jan-2025 16:10:03 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[03-Jan-2025 16:10:03 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[03-Jan-2025 16:10:03 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[03-Jan-2025 16:10:03 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[03-Jan-2025 16:10:03 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[03-Jan-2025 16:10:03 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[03-Jan-2025 16:10:03 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[03-Jan-2025 16:10:03 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[03-Jan-2025 16:10:03 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[03-Jan-2025 16:10:03 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[03-Jan-2025 16:10:03 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[03-Jan-2025 16:10:03 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[03-Jan-2025 16:10:03 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[03-Jan-2025 16:10:03 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[03-Jan-2025 16:11:00 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[03-Jan-2025 16:11:00 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[03-Jan-2025 16:11:00 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[03-Jan-2025 16:11:00 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[03-Jan-2025 16:11:00 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[03-Jan-2025 16:11:00 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[03-Jan-2025 16:11:00 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[03-Jan-2025 16:11:00 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[03-Jan-2025 16:11:00 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[03-Jan-2025 16:11:00 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[03-Jan-2025 16:11:00 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[03-Jan-2025 16:11:00 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[03-Jan-2025 16:11:00 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[03-Jan-2025 16:11:00 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[03-Jan-2025 16:11:00 Asia/Jakarta] PHP Warning:  number_format() expects parameter 1 to be float, string given in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/read_all.php on line 254
+[03-Jan-2025 18:13:29 Asia/Jakarta] PHP Notice:  Trying to access array offset on value of type null in /home/nusg7898/public_html/be/proposal_managerial/proposal_keuangan/tolak.php on line 35
