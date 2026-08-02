@@ -164,6 +164,3 @@ Catatan implementasi (dari dokumentasi internal):
 
 ---
 
-## Dokumentasi lama
-
-Catatan singkat integrasi proposal masih ada di `README.txt`. Untuk dokumentasi lengkap, gunakan file ini (`README.md`).
